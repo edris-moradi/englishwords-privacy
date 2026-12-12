@@ -20,13 +20,13 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">English Words for iPhone · Effective December 10, 2026</p>
+  <p class="muted">English Words for iPhone · Effective December 11, 2026</p>
 
   <div class="summary">
     <strong>In short:</strong> English Words has no ads, no analytics and no tracking, and we never
     sell or share your data. Most of the app works only on your iPhone. When you translate text that
-    isn't in the app's built-in word list, that text is sent to Google Cloud to be translated. It is
-    not stored, and it is not linked to your name or email.
+    isn't in the app's built-in word list, or read Persian text from a photo, the text or photo is sent
+    to Google Cloud to be processed. It is not stored, and it is not linked to your name or email.
   </div>
 
   <h2>Data stored on your device</h2>
@@ -53,7 +53,7 @@
   <h2>Anonymous ID and daily limit</h2>
   <p>The first time you translate online, the app creates a random anonymous ID with Firebase
   Authentication. It is not connected to your name, email, phone number or Apple Account. We use it
-  only to count how many online translations each person makes per day, so that everyone gets a fair
+  only to count how many online translations and photos each person sends per day, so that everyone gets a fair
   daily limit. These counts are deleted automatically within about three days.</p>
 
   <h2>App verification</h2>
@@ -70,8 +70,12 @@
   <h2>Photos, voice and pronunciation</h2>
   <ul>
     <li><strong>Photos:</strong> text in a photo you take or choose is read on your iPhone with Apple's
-    built-in text recognition. The photo is never sent to us. Only the text it contains may be
-    translated online, as described above.</li>
+    built-in text recognition. iPhones can't read Persian text this way, so for Persian a smaller copy
+    of the photo, without its location or other details, is sent over an encrypted connection to our
+    service and read with Google Cloud Vision in the United States. We do not store or log the photo or
+    its text. Google processes it in memory, does not store it, and does not use it to train its models
+    (see <a href="https://docs.cloud.google.com/vision/docs/data-usage">Google's Cloud Vision data usage FAQ</a>).
+    The text it contains may then be translated online, as described above.</li>
     <li><strong>Voice:</strong> what you say is turned into text by Apple's speech recognition. When your
     iPhone can't do this on the device, your voice is sent to Apple, under
     <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We never receive your voice.</li>
@@ -80,11 +84,11 @@
 
   <h2>Sharing with third parties</h2>
   <p>We do not sell, rent or share your data. The only service providers involved are Google
-  (Firebase and Cloud Translation), which processes online translations for us as described above,
+  (Firebase, Cloud Translation and Cloud Vision), which processes online translations and Persian photos for us as described above,
   and Apple, for speech recognition and app verification.</p>
 
   <h2>Retention and deletion</h2>
-  <p>Translated text is not kept. Daily usage counts are deleted automatically within about three
+  <p>Translated text and photos are not kept. Daily usage counts are deleted automatically within about three
   days. Everything stored on your iPhone is removed when you delete the app. If you have any question
   or request about your data, contact us at the email below.</p>
 
